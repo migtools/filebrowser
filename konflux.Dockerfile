@@ -15,7 +15,7 @@ RUN npm run typecheck && npx vite build
 # =============================================================================
 # Stage 2: Build Go backend
 # =============================================================================
-FROM brew.registry.redhat.io/rh-osbs/openshift-golang-builder:rhel_9_golang_1.25 AS builder
+FROM brew.registry.redhat.io/rh-osbs/openshift-golang-builder:rhel_9_golang_1.26 AS builder
 
 WORKDIR $APP_ROOT/app/
 COPY . .
